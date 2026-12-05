@@ -1,0 +1,640 @@
+[
+  {
+    "id": "lesson-1",
+    "group": "Python Basics",
+    "title": "Variables and return",
+    "theory": "Variables bind names to values. A function returns a value to its caller.",
+    "example": "x = 10\nprint(x)",
+    "task": "Return the supplied value.",
+    "starter": "def solve(x):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(x):\n    return x",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve(10)",
+        "expected": 10
+      },
+      {
+        "expression": "solve(\"Python\")",
+        "expected": "Python"
+      }
+    ]
+  },
+  {
+    "id": "lesson-2",
+    "group": "Python Basics",
+    "title": "Arithmetic",
+    "theory": "Use +, -, *, /, // and % to calculate values.",
+    "example": "print(12 * 3)",
+    "task": "Return the total of two quantities.",
+    "starter": "def solve(a, b):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(a, b):\n    return a + b",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve(120,180)",
+        "expected": 300
+      },
+      {
+        "expression": "solve(-5,2)",
+        "expected": -3
+      }
+    ]
+  },
+  {
+    "id": "lesson-3",
+    "group": "Python Basics",
+    "title": "Strings",
+    "theory": "Strings are immutable sequences of characters. Use slicing and methods.",
+    "example": "print(\"python\".upper())",
+    "task": "Convert text to uppercase.",
+    "starter": "def solve(text):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(text):\n    return text.upper()",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve(\"python\")",
+        "expected": "PYTHON"
+      },
+      {
+        "expression": "solve(\"Ai 2\")",
+        "expected": "AI 2"
+      }
+    ]
+  },
+  {
+    "id": "lesson-4",
+    "group": "Python Basics",
+    "title": "Conditions",
+    "theory": "An if statement selects a branch based on a Boolean expression.",
+    "example": "if 10 > 5:\n    print(\"yes\")",
+    "task": "Return whether a number is even.",
+    "starter": "def solve(n):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(n):\n    return n % 2 == 0",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve(4)",
+        "expected": true
+      },
+      {
+        "expression": "solve(7)",
+        "expected": false
+      },
+      {
+        "expression": "solve(0)",
+        "expected": true
+      }
+    ]
+  },
+  {
+    "id": "lesson-5",
+    "group": "Python Basics",
+    "title": "Loops",
+    "theory": "A for loop iterates through an iterable. Accumulators collect results.",
+    "example": "for n in range(3):\n    print(n)",
+    "task": "Sum integers from 1 through n.",
+    "starter": "def solve(n):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(n):\n    total = 0\n    for i in range(1,n+1):\n        total += i\n    return total",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve(5)",
+        "expected": 15
+      },
+      {
+        "expression": "solve(0)",
+        "expected": 0
+      },
+      {
+        "expression": "solve(10)",
+        "expected": 55
+      }
+    ]
+  },
+  {
+    "id": "lesson-6",
+    "group": "Python Basics",
+    "title": "Lists",
+    "theory": "Lists are mutable ordered collections; indexing starts at zero.",
+    "example": "items = [3, 5, 7]\nprint(items[0])",
+    "task": "Return the last item or None for an empty list.",
+    "starter": "def solve(items):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(items):\n    return items[-1] if items else None",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve([1,2,3])",
+        "expected": 3
+      },
+      {
+        "expression": "solve([])",
+        "expected": null
+      }
+    ]
+  },
+  {
+    "id": "lesson-7",
+    "group": "Python Basics",
+    "title": "Tuples",
+    "theory": "Tuples are immutable ordered collections. Unpacking assigns their elements to names.",
+    "example": "a, b = (10, 20)\nprint(a)",
+    "task": "Return a tuple containing b then a.",
+    "starter": "def solve(a, b):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(a, b):\n    return (b,a)",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "list(solve(1,2))",
+        "expected": [
+          2,
+          1
+        ]
+      },
+      {
+        "expression": "list(solve(\"a\",\"b\"))",
+        "expected": [
+          "b",
+          "a"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lesson-8",
+    "group": "Python Basics",
+    "title": "Dictionaries",
+    "theory": "Dictionaries map unique keys to values. get() supplies a default.",
+    "example": "stock = {\"red\": 20}\nprint(stock.get(\"blue\", 0))",
+    "task": "Return the stock for a colour, defaulting to zero.",
+    "starter": "def solve(stock, colour):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(stock, colour):\n    return stock.get(colour,0)",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve({\"red\":20},\"red\")",
+        "expected": 20
+      },
+      {
+        "expression": "solve({},\"blue\")",
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "lesson-9",
+    "group": "Intermediate Python",
+    "title": "Sets",
+    "theory": "Sets contain unique hashable values. Intersection finds common elements.",
+    "example": "print({1,2} & {2,3})",
+    "task": "Return sorted unique values common to both lists.",
+    "starter": "def solve(a,b):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(a,b):\n    return sorted(set(a)&set(b))",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve([1,2,2],[2,3])",
+        "expected": [
+          2
+        ]
+      },
+      {
+        "expression": "solve([], [1])",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "id": "lesson-10",
+    "group": "Intermediate Python",
+    "title": "Comprehensions",
+    "theory": "Comprehensions construct collections using expressions and optional filters.",
+    "example": "print([x*x for x in range(4)])",
+    "task": "Return squares of even numbers.",
+    "starter": "def solve(items):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(items):\n    return [x*x for x in items if x%2==0]",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve([1,2,3,4])",
+        "expected": [
+          4,
+          16
+        ]
+      },
+      {
+        "expression": "solve([-2,0])",
+        "expected": [
+          4,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lesson-11",
+    "group": "Intermediate Python",
+    "title": "Exceptions",
+    "theory": "try/except handles expected failures without stopping the program.",
+    "example": "try:\n    int(\"abc\")\nexcept ValueError:\n    print(\"invalid\")",
+    "task": "Convert a string to int or return None on ValueError.",
+    "starter": "def solve(text):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(text):\n    try:\n        return int(text)\n    except ValueError:\n        return None",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve(\"42\")",
+        "expected": 42
+      },
+      {
+        "expression": "solve(\"bad\")",
+        "expected": null
+      }
+    ]
+  },
+  {
+    "id": "lesson-12",
+    "group": "Intermediate Python",
+    "title": "Sorting with keys",
+    "theory": "sorted accepts a key function that computes the sorting criterion.",
+    "example": "print(sorted([\"aaa\",\"b\"], key=len))",
+    "task": "Sort words by length, keeping original order for ties.",
+    "starter": "def solve(words):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(words):\n    return sorted(words,key=len)",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve([\"aaa\",\"b\",\"cc\"])",
+        "expected": [
+          "b",
+          "cc",
+          "aaa"
+        ]
+      },
+      {
+        "expression": "solve([\"bb\",\"aa\"])",
+        "expected": [
+          "bb",
+          "aa"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lesson-13",
+    "group": "Intermediate Python",
+    "title": "JSON",
+    "theory": "The json module converts JSON text to Python objects.",
+    "example": "import json\nprint(json.loads('{\"qty\": 10}'))",
+    "task": "Parse JSON and return its qty field.",
+    "starter": "def solve(text):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(text):\n    import json\n    return json.loads(text)[\"qty\"]",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve('{\"qty\": 10}')",
+        "expected": 10
+      },
+      {
+        "expression": "solve('{\"qty\": 0}')",
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "lesson-14",
+    "group": "Advanced Python",
+    "title": "Classes and objects",
+    "theory": "A class defines state and behavior. __init__ initializes each instance.",
+    "example": "class Box:\n    def __init__(self, value):\n        self.value = value",
+    "task": "Implement a Counter class with increment() and value.",
+    "starter": "class Counter:\n    # Write your code here\n    pass\n",
+    "solution": "class Counter:\n    def __init__(self):\n        self.value=0\n    def increment(self):\n        self.value+=1\n        return self.value",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "Counter().value",
+        "expected": 0
+      },
+      {
+        "expression": "Counter().increment()",
+        "expected": 1
+      },
+      {
+        "expression": "(lambda c: [c.increment(),c.increment()])(Counter())",
+        "expected": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lesson-15",
+    "group": "Advanced Python",
+    "title": "Generators",
+    "theory": "yield produces values lazily and suspends function execution.",
+    "example": "def numbers():\n    yield 1\n    yield 2",
+    "task": "Yield squares from 0 through n-1.",
+    "starter": "def solve(n):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(n):\n    for i in range(n):\n        yield i*i",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "list(solve(4))",
+        "expected": [
+          0,
+          1,
+          4,
+          9
+        ]
+      },
+      {
+        "expression": "list(solve(0))",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "id": "lesson-16",
+    "group": "Advanced Python",
+    "title": "Decorators",
+    "theory": "A decorator wraps a callable to add behavior.",
+    "example": "def double(fn):\n    def wrapper(x):\n        return 2*fn(x)\n    return wrapper",
+    "task": "Implement a decorator that doubles the returned number.",
+    "starter": "def solve(fn):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(fn):\n    def wrapper(*args,**kwargs):\n        return 2*fn(*args,**kwargs)\n    return wrapper",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve(lambda x:x+1)(3)",
+        "expected": 8
+      },
+      {
+        "expression": "solve(lambda:5)()",
+        "expected": 10
+      }
+    ]
+  },
+  {
+    "id": "lesson-17",
+    "group": "Advanced Python",
+    "title": "Recursion",
+    "theory": "Recursive functions call themselves with a smaller problem and a base case.",
+    "example": "def countdown(n):\n    if n>0:\n        countdown(n-1)",
+    "task": "Return factorial for a nonnegative integer.",
+    "starter": "def solve(n):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(n):\n    return 1 if n==0 else n*solve(n-1)",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve(5)",
+        "expected": 120
+      },
+      {
+        "expression": "solve(0)",
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "lesson-18",
+    "group": "Advanced Python",
+    "title": "Async functions",
+    "theory": "async def defines a coroutine. asyncio.run executes it in an event loop.",
+    "example": "import asyncio\nasync def greet():\n    return \"hello\"",
+    "task": "Define an async function returning twice n.",
+    "starter": "async def solve(n):\n    # Write your code here\n    pass\n",
+    "solution": "async def solve(n):\n    return 2*n",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "__import__(\"asyncio\").run(solve(4))",
+        "expected": 8
+      },
+      {
+        "expression": "__import__(\"asyncio\").run(solve(0))",
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "lesson-19",
+    "group": "Data Analysis",
+    "title": "Missing values",
+    "theory": "Missing values can be represented by None. Filter them before numeric aggregation.",
+    "example": "print([x for x in [1,None,2] if x is not None])",
+    "task": "Remove None values without removing zero.",
+    "starter": "def solve(values):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(values):\n    return [x for x in values if x is not None]",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve([1,None,0])",
+        "expected": [
+          1,
+          0
+        ]
+      },
+      {
+        "expression": "solve([None])",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "id": "lesson-20",
+    "group": "Data Analysis",
+    "title": "Mean",
+    "theory": "The arithmetic mean is the sum divided by count.",
+    "example": "print(sum([10,20])/2)",
+    "task": "Return the mean, or None for empty data.",
+    "starter": "def solve(values):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(values):\n    return sum(values)/len(values) if values else None",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve([10,20,30])",
+        "expected": 20
+      },
+      {
+        "expression": "solve([])",
+        "expected": null
+      }
+    ]
+  },
+  {
+    "id": "lesson-21",
+    "group": "Data Analysis",
+    "title": "NumPy arrays",
+    "theory": "NumPy arrays support vectorized arithmetic. The runtime loads NumPy when imported.",
+    "example": "import numpy as np\nprint(np.array([1,2])*2)",
+    "task": "Use NumPy to double values and return a list.",
+    "starter": "def solve(values):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(values):\n    import numpy as np\n    return (np.array(values)*2).tolist()",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve([1,2,3])",
+        "expected": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "expression": "solve([-1,0])",
+        "expected": [
+          -2,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lesson-22",
+    "group": "Data Analysis",
+    "title": "Pandas filtering",
+    "theory": "A Boolean mask selects DataFrame rows meeting a condition.",
+    "example": "import pandas as pd\ndf=pd.DataFrame({\"qty\":[10,20]})\nprint(df[df.qty>10])",
+    "task": "Return quantities greater than threshold using pandas.",
+    "starter": "def solve(values, threshold):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(values, threshold):\n    import pandas as pd\n    s=pd.Series(values)\n    return s[s>threshold].tolist()",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve([10,20,30],15)",
+        "expected": [
+          20,
+          30
+        ]
+      },
+      {
+        "expression": "solve([1],1)",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "id": "lesson-23",
+    "group": "AI Engineering",
+    "title": "Label encoding",
+    "theory": "Map distinct categories to integer IDs. Sorted categories make the mapping deterministic.",
+    "example": "labels=sorted(set([\"red\",\"blue\"]))\nprint(labels.index(\"red\"))",
+    "task": "Encode categories using sorted unique labels.",
+    "starter": "def solve(labels):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(labels):\n    mapping={v:i for i,v in enumerate(sorted(set(labels)))}\n    return [mapping[v] for v in labels]",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve([\"red\",\"blue\",\"red\"])",
+        "expected": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "expression": "solve([])",
+        "expected": []
+      }
+    ]
+  },
+  {
+    "id": "lesson-24",
+    "group": "AI Engineering",
+    "title": "Min-max scaling",
+    "theory": "Scale a feature using (x-min)/(max-min). Constant features can map to zero.",
+    "example": "print((15-10)/(20-10))",
+    "task": "Scale nonempty values to the range 0 to 1.",
+    "starter": "def solve(values):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(values):\n    lo,hi=min(values),max(values)\n    return [(x-lo)/(hi-lo) if hi!=lo else 0 for x in values]",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve([10,15,20])",
+        "expected": [
+          0,
+          0.5,
+          1
+        ]
+      },
+      {
+        "expression": "solve([5,5])",
+        "expected": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lesson-25",
+    "group": "AI Engineering",
+    "title": "Classification accuracy",
+    "theory": "Accuracy is the fraction of correct predictions among all examples.",
+    "example": "print(sum(a==b for a,b in zip([1,0],[1,1]))/2)",
+    "task": "Return accuracy for equal-length nonempty lists.",
+    "starter": "def solve(actual,predicted):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(actual,predicted):\n    return sum(a==b for a,b in zip(actual,predicted))/len(actual)",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve([1,0,1,0],[1,1,1,0])",
+        "expected": 0.75
+      },
+      {
+        "expression": "solve([1],[0])",
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "lesson-26",
+    "group": "Projects",
+    "title": "Production report",
+    "theory": "Aggregate records by category to build a production summary.",
+    "example": "totals={}\nfor colour,qty in [(\"red\",10),(\"red\",20)]:\n    totals[colour]=totals.get(colour,0)+qty",
+    "task": "Return total quantity per colour from pairs of colour and quantity.",
+    "starter": "def solve(records):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(records):\n    totals={}\n    for colour,qty in records:\n        totals[colour]=totals.get(colour,0)+qty\n    return totals",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve([(\"red\",10),(\"blue\",5),(\"red\",20)])",
+        "expected": {
+          "red": 30,
+          "blue": 5
+        }
+      },
+      {
+        "expression": "solve([])",
+        "expected": {}
+      }
+    ]
+  },
+  {
+    "id": "lesson-27",
+    "group": "Projects",
+    "title": "Inventory balance",
+    "theory": "Inventory balance equals inward quantity minus outward quantity. Aggregate transactions by item.",
+    "example": "balance={\"A\":100}\nbalance[\"A\"]-=30",
+    "task": "Return balances by item from (item, signed quantity) records.",
+    "starter": "def solve(records):\n    # Write your code here\n    pass\n",
+    "solution": "def solve(records):\n    balances={}\n    for item,qty in records:\n        balances[item]=balances.get(item,0)+qty\n    return balances",
+    "hint": "Try the technique in the example. Return the result rather than printing it.",
+    "tests": [
+      {
+        "expression": "solve([(\"A\",100),(\"A\",-30),(\"B\",20)])",
+        "expected": {
+          "A": 70,
+          "B": 20
+        }
+      },
+      {
+        "expression": "solve([])",
+        "expected": {}
+      }
+    ]
+  }
+]

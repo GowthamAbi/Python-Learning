@@ -1,0 +1,13 @@
+import {Router} from 'express';
+import rateLimit from 'express-rate-limit';
+import {authenticate} from '../controllers/auth.js';
+import {getProgress,saveProgress} from '../controllers/progress.js';
+import auth from '../middleware/auth.js';
+const router=Router();
+const wrap=fn=>(req,res,next)=>Promise.resolve(fn(req,res,next)).catch(next);
+const limiter=rateLimit({windowMs:60000,limit:15});
+router.post('/register',limiter,wrap(authenticate));
+router.post('/login',limiter,wrap(authenticate));
+router.get('/progress',auth,wrap(getProgress));
+router.put('/progress/:id',auth,wrap(saveProgress));
+export default router;

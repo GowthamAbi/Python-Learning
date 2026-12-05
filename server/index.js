@@ -1,0 +1,14 @@
+import 'dotenv/config';
+import express from 'express';
+import mongoose from 'mongoose';
+import cors from 'cors';
+import api from './routes/api.js';
+if(!process.env.MONGO_URI||!process.env.JWT_SECRET||!process.env.CLIENT_ORIGIN)throw Error('Configure server .env first');
+const app=express();
+app.use(cors({origin:process.env.CLIENT_ORIGIN}));
+app.use(express.json({limit:'100kb'}));
+app.get('/api/health',(_,res)=>res.json({ok:true}));
+app.use('/api',api);
+app.use((err,req,res,next)=>{console.error(err.message);res.status(500).json({error:'Server error'});});
+await mongoose.connect(process.env.MONGO_URI);
+app.listen(process.env.PORT||5000,()=>console.log('SkillForge API ready'));
